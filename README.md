@@ -1,6 +1,27 @@
-# Assignment 5: JavaScript Basics
+<div align="center">
 
-Adilzhan Kuandykov · SE-2526
+# ⚙️ JavaScript Basics
+
+**Variables, DOM manipulation, events, a calculator and a to-do list.**
+
+Assignment 5 · *Web Technologies 1* · Astana IT University
+
+### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A5/)
+
+![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A5?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A5?style=flat-square)
+
+[Run locally](#run-locally) •
+[Pages](#pages) •
+[How to use](#how-to-use) •
+[GitHub Pages](#github-pages)
+
+</div>
+
+---
 
 A small website for practicing JavaScript, DOM manipulation and events. It uses plain HTML, CSS and JavaScript with no libraries or build tools.
 
@@ -43,3 +64,11 @@ Tasks are stored in the `tasks` array. Reloading or leaving the page clears them
 ## GitHub Pages
 
 The site is published from the root of the `main` branch. `.nojekyll` keeps the files served as a plain static website.
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
