@@ -6,13 +6,13 @@
 
 Assignment 5 · *Web Technologies 1* · Astana IT University
 
-### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A5/)
+### [🔗 Open the live website](https://adilzhandev.github.io/javascript-dom-basics/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A5?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A5?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/javascript-dom-basics?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/javascript-dom-basics?style=flat-square)
 
 [Run locally](#run-locally) •
 [Pages](#pages) •
@@ -25,7 +25,7 @@ Assignment 5 · *Web Technologies 1* · Astana IT University
 
 A small website for practicing JavaScript, DOM manipulation and events. It uses plain HTML, CSS and JavaScript with no libraries or build tools.
 
-[Open the website](https://adilzhandev.github.io/AITU-WT-A5/)
+[Open the website](https://adilzhandev.github.io/javascript-dom-basics/)
 
 ## Run locally
 
