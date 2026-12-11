@@ -65,10 +65,8 @@ Tasks are stored in the `tasks` array. Reloading or leaving the page clears them
 
 The site is published from the root of the `main` branch. `.nojekyll` keeps the files served as a plain static website.
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
